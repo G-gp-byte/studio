@@ -1,0 +1,16 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-health",
+      "description": "Clean health dashboard illustration",
+      "imageUrl": "https://picsum.photos/seed/health1/800/600",
+      "imageHint": "health wellness"
+    },
+    {
+      "id": "water-splash",
+      "description": "Refreshing water splash",
+      "imageUrl": "https://picsum.photos/seed/water/600/400",
+      "imageHint": "water glass"
+    }
+  ]
+}
